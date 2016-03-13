@@ -2,7 +2,7 @@
 
 ## Käyttötarkoitus
 
-Ohjelmalla tehdään tiilipohjaisia kenttiä peleihin. Lähinnä itseäni varten helpottamaan kenttien tekemistä/muokkaamista omiin peleihini.
+Ohjelmalla tehdään tiilipohjaisia kenttiä peleihin. Ohjelma tulee lähinnä itseäni varten helpottamaan kenttien tekemistä/muokkaamista omiin peleihini.
 
 ## Toiminnot
 
