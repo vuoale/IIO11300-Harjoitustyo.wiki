@@ -1,0 +1,9 @@
+# KESKEN OLEVA SPEKSI
+
+## Käyttötarkoitus
+
+Ohjelmalla tehdään tiilipohjaisia kenttiä peleihin. Lähinnä itseäni varten helpottamaan kenttien tekemistä/muokkaamista omiin peleihini.
+
+## Toiminnot
+
+![](http://i.imgur.com/VHGWX6e.png)
