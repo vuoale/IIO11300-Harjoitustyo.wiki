@@ -6,4 +6,4 @@ Ohjelmalla tehdään tiilipohjaisia kenttiä peleihin. Ohjelma tulee lähinnä i
 
 ## Toiminnot
 
-![](http://i.imgur.com/VHGWX6e.png)
+![](http://i.imgur.com/WGMCyOd.png)
