@@ -7,3 +7,9 @@ Ohjelmalla tehdään tiilipohjaisia kenttiä peleihin. Ohjelma tulee lähinnä i
 ## Toiminnot
 
 ![](http://i.imgur.com/o03n6CP.png)
+
+## Alustava suunnitelma
+
+Toteutetaan 3-kerros arkkitehtuurilla:
+
+![](http://i.imgur.com/H7JW3GN.png)
