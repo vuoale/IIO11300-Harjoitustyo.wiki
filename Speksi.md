@@ -1,4 +1,4 @@
-# KESKEN OLEVA SPEKSI
+# Speksi
 
 ## Käyttötarkoitus
 
