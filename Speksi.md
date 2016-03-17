@@ -24,3 +24,8 @@ Esimerkki teksti filuun tallennettavasta kentästä:
 Tästä pelkistetty versio: (_Tiled ohjelmasta otettu screenshot_)
 
 ![](http://www.raywenderlich.com/wp-content/uploads/2013/05/Tile-map-with-spawn-point1.jpg) 
+
+## Muuta
+
+Työaika arvio: 50 h
+[Työnajan seuranta](https://github.com/vuoale/IIO11300-Harjoitustyo/wiki/Tuntikirjanpito)
