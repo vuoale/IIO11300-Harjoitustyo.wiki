@@ -16,4 +16,4 @@ Toteutetaan 3-kerros arkkitehtuurilla:
 
 Esimerkki teksti filuun tallennettavasta kentästä:
 ![](http://student.labranet.jamk.fi/~H8346/cpp/harkkatyo/liitteet/map.png)
-_esim. lattiatiili on merkitty "00" ja seinätiili "01"_
+`esim. lattiatiili on merkitty "00" ja seinätiili "01"`
