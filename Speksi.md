@@ -21,9 +21,10 @@ Esimerkki teksti filuun tallennettavasta kentästä:
 
 ## UI Mockup
 
-Tästä pelkistetty versio: (_Tiled ohjelmasta otettu screenshot_)
+Tästä pelkistetty versio:
 
 ![](http://www.raywenderlich.com/wp-content/uploads/2013/05/Tile-map-with-spawn-point1.jpg) 
+(_Tiled ohjelmasta otettu screenshot_)
 
 ## Muuta
 
