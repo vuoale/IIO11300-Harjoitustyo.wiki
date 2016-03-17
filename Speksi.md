@@ -28,4 +28,5 @@ Tästä pelkistetty versio: (_Tiled ohjelmasta otettu screenshot_)
 ## Muuta
 
 Työaika arvio: 50 h
+
 [Työnajan seuranta](https://github.com/vuoale/IIO11300-Harjoitustyo/wiki/Tuntikirjanpito)
