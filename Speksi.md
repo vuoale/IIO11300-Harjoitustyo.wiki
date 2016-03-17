@@ -18,3 +18,9 @@ Esimerkki teksti filuun tallennettavasta kentästä:
 ![](http://student.labranet.jamk.fi/~H8346/cpp/harkkatyo/liitteet/map.png)
 
 `esim. lattiatiili on merkitty "00" ja seinätiili "01"`
+
+## UI Mockup
+
+Tästä pelkistetty versio: (_Tiled ohjelmasta otettu screenshot_)
+
+![](http://www.raywenderlich.com/wp-content/uploads/2013/05/Tile-map-with-spawn-point1.jpg) 
