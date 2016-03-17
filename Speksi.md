@@ -13,3 +13,7 @@ Ohjelmalla tehdään tiilipohjaisia kenttiä peleihin. Ohjelma tulee lähinnä i
 Toteutetaan 3-kerros arkkitehtuurilla:
 
 ![](http://i.imgur.com/H7JW3GN.png)
+
+Esimerkki teksti filuun tallennettavasta kentästä:
+![](http://student.labranet.jamk.fi/~H8346/cpp/harkkatyo/liitteet/map.png)
+_esim. lattiatiili on merkitty "00" ja seinätiili "01"_
