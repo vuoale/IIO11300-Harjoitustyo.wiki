@@ -4,5 +4,6 @@
 |:----:|:----:|:----:|
 | 13.3.2016 | 4 h | Aiheen mietintä, tarvittavien tekniikoiden kartoitus, speksin tekeminen |
 | 19.3.2016 | 5 h | UI:n ja luokkien pohjat, uuden kentän luominen aloitettu |
-| 1.4.2016 | 7 h | tilesetin lataaminen |
-| Yhteensä | 16 h |  | 
+| 1.4.2016 | 7 h | Tilesetin lataaminen |
+| 2.4.2016 | 2 h | Tilesetin lataaminen jatkuu |
+| Yhteensä | 18 h |  | 
