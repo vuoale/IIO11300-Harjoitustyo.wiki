@@ -6,4 +6,5 @@
 | 19.3.2016 | 5 h | UI:n ja luokkien pohjat, uuden kentän luominen aloitettu |
 | 1.4.2016 | 7 h | Tilesetin lataaminen |
 | 2.4.2016 | 7 h | Tilesetin lataaminen jatkuu. Eeppinen taistelu Microsoftin default templateja vastaan, jonka voitin lopulta |
-| Yhteensä | 23 h |  | 
+| 3.4.2016 | 2 h | Tilesetin lataaminen jatkuu edelleen |
+| Yhteensä | 25 h |  | 
