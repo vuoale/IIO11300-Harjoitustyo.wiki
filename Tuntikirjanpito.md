@@ -7,4 +7,5 @@
 | 1.4.2016 | 7 h | Tilesetin lataaminen |
 | 2.4.2016 | 7 h | Tilesetin lataaminen jatkuu. Eeppinen taistelu Microsoftin default templateja vastaan, jonka voitin lopulta |
 | 3.4.2016 | 5 h | Tiilien lisääminen tilesetistä -> mappiin |
-| Yhteensä | 27 h |  | 
+| 4.4.2016 | 2 h | Tiilien lisääminen tilesetistä -> mappiin jatkuu |
+| Yhteensä | 29 h |  | 
