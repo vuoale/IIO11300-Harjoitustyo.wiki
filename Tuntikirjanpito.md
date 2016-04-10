@@ -10,4 +10,5 @@
 | 4.4.2016 | 2 h | Tiilien lisääminen tilesetistä -> mappiin jatkuu |
 | 5.4.2016 | 2 h | Mapin tallennus txt-filuun |
 | 9.4.2016 | 5 h | Mapin avaus txt-filusta |
-| Yhteensä | 36 h |  | 
+| 10.4.2016 | 2 h | Mapin avaus txt-filusta jatkuu |
+| Yhteensä | 38 h |  | 
