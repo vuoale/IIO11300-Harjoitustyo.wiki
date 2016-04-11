@@ -40,7 +40,7 @@ _* Pohdin suunnitelmassa missä tilesetin lataus ja käsittely kannattaisi tehd�
 * Poikkeusten käsittely tehty kaikkialle missä virheitä voi tapahtua
 * Käyttäjän syötteet tarkistetaan kaikkialla missä virheellistä tietoa voi syöttää
 
-## 3. Kuvaruutukaappaukset + käyttöohjeet
+## 3. Kuvat + käyttöohjeet
 
 * TODO
 
