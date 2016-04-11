@@ -39,3 +39,27 @@ _* Pohdin suunnitelmassa missä tilesetin lataus ja käsittely kannattaisi tehd�
 * Tuli siis 2-kerros arkkitehtuuri, jossa UI ja logiikka ovat eroteltuna toisistaan
 * Poikkeusten käsittely tehty kaikkialle missä virheitä voi tapahtua
 * Käyttäjän syötteet tarkistetaan kaikkialla missä virheellistä tietoa voi syöttää
+
+## 3. Kuvaruutukaappaukset + käyttöohjeet
+
+* TODO
+
+## 4. Ohjelman tarvitsemat tiedostot
+
+* TODO
+
+## 5. Bugit + jatkokehitysideat
+
+* TODO
+
+## 6. Tuntikirjanpito
+
+* https://github.com/vuoale/IIO11300-Harjoitustyo/wiki/Tuntikirjanpito
+
+## 7. Analyysi
+
+* TODO
+
+## 8. Tekijä + itsearvio
+
+* TODO
