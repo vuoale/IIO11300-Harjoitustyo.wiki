@@ -11,4 +11,5 @@
 | 5.4.2016 | 2 h | Mapin tallennus txt-filuun |
 | 9.4.2016 | 5 h | Mapin avaus txt-filusta |
 | 10.4.2016 | 5 h | Mapin avaus txt-filusta jatkuu, koodin siistimistä ja kommentoimista |
-| Yhteensä | 41 h |  | 
+| 11.4.2016 | 2 h | App.config, loppuraportti |
+| Yhteensä | 43 h |  | 
