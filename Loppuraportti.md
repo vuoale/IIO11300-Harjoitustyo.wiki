@@ -5,7 +5,7 @@
     * margin tiilien välillä pikseleinä
 * Mukana tulee _tileset.png_ kuva, jonka speksit ovat 16x16 ja 1px margin
     * kuva voi olla missä tahansa hakemistossa, haetaan ohjelmassa sieltä OpenFileDialogilla
-    * App.configiin voidaan myös määrittää polku, jos samaa kuvaa käytetään usein. Oletuksena polku on "d:\\tileset.png"
+    * App.configiin voidaan myös määrittää polku, jos samaa kuvaa käytetään usein. Oletuksena polku on _"d:\\tileset.png"_
 
 ## 2. Tietoa ohjelmasta
 
@@ -31,3 +31,6 @@ _* Pohdin suunnitelmassa missä tilesetin lataus ja käsittely kannattaisi tehd�
 1. Tiilien poistaminen kentästä (totesin turhaksi, sillä uusia tiiliä voi pistää vanhojen päälle, jolloin vanha poistuu automaattisesti)
 2. Kentän zoomaus (ehkä toteutan vielä jos kerkeän)
 3. Mapin tallennus muihin tietovarastoihin kuin txt-filuun (totesin turhaksi, sillä käytän omissa peleissäni vain txt-filu pohjaisia kenttiä)
+
+**Ei-toiminnalliset vaatimukset:**
+
