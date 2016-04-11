@@ -34,3 +34,6 @@ _* Pohdin suunnitelmassa missä tilesetin lataus ja käsittely kannattaisi tehd�
 
 **Ei-toiminnalliset vaatimukset:**
 
+* Suunnitelman mukaan piti toteuttaa 3-kerros arkkitehtuurilla
+* Data Access kerros jäi kuitenkin pois, sillä kaikki muut tietovarastot paitsi txt-filu jäivät myös pois. Pelkän sen takia olisi ollut aivan turhaa tehdä kokonaan uutta kerrosta.
+* Tuli siis 2-kerros arkkitehtuuri, jossa UI ja logiikka ovat eroteltuna toisistaan
