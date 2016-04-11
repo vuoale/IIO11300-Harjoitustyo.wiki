@@ -9,15 +9,23 @@
 
 ## 2. Tietoa ohjelmasta
 
-Toteutetut toiminnalliset vaatimukset:
+**Toteutetut toiminnalliset vaatimukset:**
 
-1. Uuden kentän luonti (map-olio)
+1. Uuden kentän luonti (_map-olio_)
   * kentän korkeuden ja leveyden määrittäminen (tiilien lkm pysty- ja vaakasuunnassa)
-2. Tilesetin luonti (tileset-olio) **_yli vaatimusten_**
+2. Tilesetin luonti (_tileset-olio_) **_yli vaatimusten*_**
   * yhden tiilen leveyden ja korkeuden määrittäminen (pikseleinä)
   * käytettävän tileset-kuvan valitseminen hakemistosta
   * tilesetin marginin määrittäminen (pikseleinä)
-  * tileset-kuvan palastelu yksittäisiksi tiiliksi (tile-oliot)
+  * tileset-kuvan palastelu yksittäisiksi tiiliksi (_tile-oliot_)
 3. Tiilien lisääminen tilesetistä -> mappiin
 4. Kentän tallentaminen txt-filuun
-  * 
+  * tallennetaan myös käytetyn tilesetin tiedot **_yli vaatimusten_**
+5. Kentän avaaminen txt-tiedostosta
+  * avaa myös käytetyn tilesetin **_yli vaatimusten_**
+
+_* Pohdin suunnitelmassa missä tilesetin lataus ja käsittely kannattaisi tehdä, ja päätin tehdä sille kokonaan oman luokan_
+
+**Toteuttamatta jääneet toiminnalliset vaatimukset:**
+
+1. Tiilien poistaminen kentästä (totesin turhaksi sillä 
