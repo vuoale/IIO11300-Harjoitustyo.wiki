@@ -50,6 +50,7 @@ _* Pohdin suunnitelmassa missä tilesetin lataus ja käsittely kannattaisi tehd�
 * Mukana tulee _tileset.png_ kuva, jonka speksit ovat 16x16 ja 1 px margin
     * kuva voi olla missä tahansa hakemistossa, haetaan ohjelmassa sieltä OpenFileDialogilla
     * App.configiin voidaan myös määrittää polku, jos samaa kuvaa käytetään usein. Oletuksena polku on _"d:\\tileset.png"_
+    * Myös kaikki muut uuden mapin luonnin yhteydessä tarvittavat tiedot voidaan määrittää App.configiin.
 
 ## 5. Ongelmat + jatkokehitysideat
 
