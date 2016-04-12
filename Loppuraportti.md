@@ -41,6 +41,7 @@ _* Pohdin suunnitelmassa missä tilesetin lataus ja käsittely kannattaisi tehd�
 ![](http://i.imgur.com/abs0h4p.png)
 ![](http://i.imgur.com/q2VENtK.png)
 ![](http://i.imgur.com/brusTUt.png)
+![](http://i.imgur.com/B1bDU8n.png)
 
 ## 4. Ohjelman tarvitsemat tiedostot
 
