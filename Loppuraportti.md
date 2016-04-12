@@ -87,7 +87,8 @@ _* Pohdin suunnitelmassa missä tilesetin lataus ja käsittely kannattaisi tehd�
     * syötteiden tarkistus,
     * kerrosarkkitehtuuri,
     * INotifyPropertyChanged,
-    * LINQ
+    * LINQ,
+    * App.configiin kaikki muuttuva data
 
 * Opin myös uusia asioita, joita kurssilla ei ollut: 
     * kuvien käsittely (bitmap, croppedbitmap ym.),
