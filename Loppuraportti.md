@@ -42,7 +42,10 @@ _* Pohdin suunnitelmassa missä tilesetin lataus ja käsittely kannattaisi tehd�
 
 ## 3. Kuvat + käyttöohjeet
 
-* TODO
+![](http://imgur.com/1yJGWan)
+![](http://imgur.com/abs0h4p)
+![](http://imgur.com/q2VENtK)
+![](http://imgur.com/brusTUt)
 
 ## 4. Ohjelman tarvitsemat tiedostot
 
