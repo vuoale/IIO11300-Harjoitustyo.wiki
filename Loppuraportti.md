@@ -73,7 +73,7 @@ _* Pohdin suunnitelmassa missä tilesetin lataus ja käsittely kannattaisi tehd�
 ## 6. Tuntikirjanpito
 
 * https://github.com/vuoale/IIO11300-Harjoitustyo/wiki/Tuntikirjanpito
-* Yht. 44 h eli speksissä arvioimani 50 h meni aika nappiin
+* Yht. 47 h eli speksissä arvioimani 50 h meni aika nappiin
 
 ## 7. Analyysi
 
