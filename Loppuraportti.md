@@ -58,7 +58,7 @@ _* Pohdin suunnitelmassa missä tilesetin lataus ja käsittely kannattaisi tehd�
 * Jos tilesetistä laitetaan tiili mappiin, vaihdetaan tilesetistä tiiltä, ja laitetaan uudestaan samaan paikkaan mapissa (klikkaamatta välissä muualle mapissa), tiili ei vaihdu mappiin
     * Johtuu siitä, että tiilen lisäys mappiin tapahtuu, kun mapin listviewin (lvMap) SelectionChanged-event tapahtuu
 * Jos annetut tilesetin tiedot (leveys, korkeus, margin) eivät vastaa täsmälleen sitä, mitä ne todellisuudessa ovat kuvassa, ei tilesetin luominen onnistu
-    * Jo yhdenkin pikselinkin heitto aiheuttaa tämän, sillä kuvan palasteluun liittyvät laskut ei mene tasan
+    * Jo yhden pikselin heitto aiheuttaa tämän, sillä kuvan palasteluun liittyvät laskut eivät mene tasan
 
 **Jatkokehitysideat**
 
