@@ -75,7 +75,8 @@ _* Pohdin suunnitelmassa missä tilesetin lataus ja käsittely kannattaisi tehd�
 
 ## 7. Analyysi
 
-* TODO
+* Harkkatyötä tehdessäni kurssilla opitut asiat "vahvistuivat": C# (olio-ohjelmointi, tietorakenteet, tiedostojen käsittely), WPF, XAML, DataBindaus, poikkeusten käsittely, kerrosarkkitehtuuri
+* Opin myös uusia asioita, joita kurssilla ei ollut: kuvien käsittely (bitmap, croppedbitmap), ...
 
 ## 8. Tekijä + itsearvio
 
