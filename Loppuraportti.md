@@ -95,7 +95,7 @@ _* Pohdin suunnitelmassa missä tilesetin lataus ja käsittely kannattaisi tehd�
 **Suurimmat haasteet**
 
 * UI:n saaminen siistin näköiseksi
-    * Aina jäi tiilien väliin jotain rakoja ja muuta hässäkkää. 
+    * Aina jäi tiilien väliin jotain rakoja ja muuta hässäkkää
     * Piti käydä läpi käyttämieni eri kontrollien Microsoftin default templaatteja sekä tyylejä ja kaivella niistä, mitkä määritykset aiheuttivat ongelmia
     * Opettelin tekemään omia XAML templaatteja ja tyylejä, joilla ylikirjoitin defaultit
 
@@ -104,6 +104,13 @@ _* Pohdin suunnitelmassa missä tilesetin lataus ja käsittely kannattaisi tehd�
     * Etenkin oikean tiilen hakemisessa tilesetistä numeron perusteella LINQ:lla
 
 * Tilesetin (+ tiilien) luominen kuvasta
+
+**Mitä kannattaisi tutkia**
+
+* Jatkokehitysideoista pidän tärkeimpänä "Undo/redo" -toimintoa
+* Tämän toteuttaminen vaatisi MVVM-mallin opiskelua
+* Mallia voisi muuttaa vain komennoilla, ja jokainen komento olisi suoritettavissa nurin päin
+* Käyttäjä tekee jonkin toiminnon, ohjelma luo komennon, suorittaa sen ja laittaa nurin päin käännetyn komennon undo-pinoon. Kun käyttäjä klikkaa "undo", ohjelma suorittaa ylimmän komennon undo-pinosta, kääntää sen taas nurin päin (jotta saadaan alkuperäinen komento takaisin) ja laittaa sen redo-pinoon.
 
 ## 8. Tekijä + itsearvio
 
