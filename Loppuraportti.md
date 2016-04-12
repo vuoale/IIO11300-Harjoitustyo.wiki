@@ -102,6 +102,9 @@ _* Pohdin suunnitelmassa miss채 tilesetin lataus ja k채sittely kannattaisi tehd�
 * Mapin (+ tilesetin) avaaminen tiedostosta
     * T채m채n miettimisess채 meni kauan
     * Etenkin oikean tiilen hakemisessa tilesetist채 numeron perusteella LINQ:lla
+
+* Tilesetin (+ tiilien) luominen kuvasta
+
 ## 8. Tekij채 + itsearvio
 
 * TODO
