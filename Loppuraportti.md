@@ -110,7 +110,8 @@ _* Pohdin suunnitelmassa missä tilesetin lataus ja käsittely kannattaisi tehd�
 * Jatkokehitysideoista pidän tärkeimpänä "Undo/redo" -toimintoa
 * Tämän toteuttaminen vaatisi MVVM-mallin opiskelua
 * Mallia voisi muuttaa vain komennoilla, ja jokainen komento olisi suoritettavissa nurin päin
-* Käyttäjä tekee jonkin toiminnon, ohjelma luo komennon, suorittaa sen ja laittaa nurin päin käännetyn komennon undo-pinoon. Kun käyttäjä klikkaa "undo", ohjelma suorittaa ylimmän komennon undo-pinosta, kääntää sen taas nurin päin (jotta saadaan alkuperäinen komento takaisin) ja laittaa sen redo-pinoon.
+* Kun käyttäjä tekee jonkin toiminnon, ohjelma luo komennon, suorittaa sen ja laittaa nurin päin käännetyn komennon undo-pinoon. 
+* Kun käyttäjä klikkaa "undo", ohjelma suorittaa ylimmän komennon undo-pinosta, kääntää sen taas nurin päin (jotta saadaan alkuperäinen komento takaisin) ja laittaa sen redo-pinoon.
 
 ## 8. Tekijä + itsearvio
 
