@@ -1,11 +1,6 @@
 ## 1. Asennus
 * Järjestelmävaatimukset: .NET Framework 4.5.2
-* Vaatii jonkin tileset-kuvan ja sen speksit eli:
-    * yhden tiilen leveys + korkeus pikseleinä, sekä
-    * margin tiilien välillä pikseleinä
-* Mukana tulee _tileset.png_ kuva, jonka speksit ovat 16x16 ja 1px margin
-    * kuva voi olla missä tahansa hakemistossa, haetaan ohjelmassa sieltä OpenFileDialogilla
-    * App.configiin voidaan myös määrittää polku, jos samaa kuvaa käytetään usein. Oletuksena polku on _"d:\\tileset.png"_
+* ClickOnce asennus
 
 ## 2. Tietoa ohjelmasta
 
@@ -49,11 +44,19 @@ _* Pohdin suunnitelmassa missä tilesetin lataus ja käsittely kannattaisi tehd�
 
 ## 4. Ohjelman tarvitsemat tiedostot
 
-* TODO
+* Vaatii jonkin tileset-kuvan ja sen speksit eli:
+    * yhden tiilen leveys + korkeus pikseleinä, sekä
+    * margin tiilien välillä pikseleinä
+* Mukana tulee _tileset.png_ kuva, jonka speksit ovat 16x16 ja 1px margin
+    * kuva voi olla missä tahansa hakemistossa, haetaan ohjelmassa sieltä OpenFileDialogilla
+    * App.configiin voidaan myös määrittää polku, jos samaa kuvaa käytetään usein. Oletuksena polku on _"d:\\tileset.png"_
 
 ## 5. Bugit + jatkokehitysideat
 
-* TODO
+**Bugit**
+
+* Jos tilesetistä laitetaan tiili mappiin, vaihdetaan tilesetistä tiiltä, ja laitetaan uudestaan samaan paikkaan mapissa (klikkaamatta välissä muualle mapissa), tiili ei vaihdu mappiin
+    * Johtuu siitä, että tiilen lisäys mappiin tapahtuu, kun mapin listviewin (lvMap) SelectionChanged-event tapahtuu
 
 ## 6. Tuntikirjanpito
 
