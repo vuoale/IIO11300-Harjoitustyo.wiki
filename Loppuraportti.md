@@ -99,6 +99,9 @@ _* Pohdin suunnitelmassa missä tilesetin lataus ja käsittely kannattaisi tehd�
     * Piti käydä läpi käyttämieni eri kontrollien Microsoftin default templaatteja sekä tyylejä ja kaivella niistä, mitkä määritykset aiheuttivat ongelmia
     * Opettelin tekemään omia XAML templaatteja ja tyylejä, joilla ylikirjoitin defaultit
 
+* Mapin (+ tilesetin) avaaminen tiedostosta
+    * Tämän miettimisessä meni kauan
+    * Etenkin oikean tiilen hakemisessa tilesetistä numeron perusteella LINQ:lla
 ## 8. Tekijä + itsearvio
 
 * TODO
