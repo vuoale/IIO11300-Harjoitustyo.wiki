@@ -51,12 +51,14 @@ _* Pohdin suunnitelmassa missä tilesetin lataus ja käsittely kannattaisi tehd�
     * kuva voi olla missä tahansa hakemistossa, haetaan ohjelmassa sieltä OpenFileDialogilla
     * App.configiin voidaan myös määrittää polku, jos samaa kuvaa käytetään usein. Oletuksena polku on _"d:\\tileset.png"_
 
-## 5. Bugit + jatkokehitysideat
+## 5. Ongelmat + jatkokehitysideat
 
-**Bugit**
+**Ongelmat**
 
 * Jos tilesetistä laitetaan tiili mappiin, vaihdetaan tilesetistä tiiltä, ja laitetaan uudestaan samaan paikkaan mapissa (klikkaamatta välissä muualle mapissa), tiili ei vaihdu mappiin
     * Johtuu siitä, että tiilen lisäys mappiin tapahtuu, kun mapin listviewin (lvMap) SelectionChanged-event tapahtuu
+* Jos annetut tilesetin tiedot (leveys, korkeus, margin) eivät vastaa täsmälleen sitä, mitä ne todellisuudessa ovat kuvassa, ei tilesetin luominen onnistu
+    * Jo yhdenkin pikselinkin heitto aiheuttaa tämän, sillä kuvan palasteluun liittyvät laskut ei mene tasan
 
 **Jatkokehitysideat**
 
