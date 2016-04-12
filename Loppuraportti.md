@@ -30,7 +30,7 @@ _* Pohdin suunnitelmassa missä tilesetin lataus ja käsittely kannattaisi tehd�
 **Ei-toiminnalliset vaatimukset:**
 
 * Suunnitelman mukaan piti toteuttaa 3-kerros arkkitehtuurilla
-* Data Access kerros jäi kuitenkin pois, sillä kaikki muut tietovarastot paitsi txt-filu jäivät myös pois. Pelkän sen takia olisi ollut aivan turhaa tehdä kokonaan uutta kerrosta.
+* Data Access kerros jäi kuitenkin pois, sillä kaikki muut tietovarastot paitsi txt-filu jäivät myös pois. Pelkästään sen takia olisi ollut aivan turhaa tehdä kokonaan uutta kerrosta.
 * Tuli siis 2-kerros arkkitehtuuri, jossa UI ja logiikka ovat eroteltuna toisistaan
 * Poikkeusten käsittely tehty kaikkialle missä virheitä voi tapahtua
 * Käyttäjän syötteet tarkistetaan kaikkialla missä virheellistä tietoa voi syöttää
@@ -57,6 +57,14 @@ _* Pohdin suunnitelmassa missä tilesetin lataus ja käsittely kannattaisi tehd�
 
 * Jos tilesetistä laitetaan tiili mappiin, vaihdetaan tilesetistä tiiltä, ja laitetaan uudestaan samaan paikkaan mapissa (klikkaamatta välissä muualle mapissa), tiili ei vaihdu mappiin
     * Johtuu siitä, että tiilen lisäys mappiin tapahtuu, kun mapin listviewin (lvMap) SelectionChanged-event tapahtuu
+
+**Jatkokehitysideat**
+
+* Mapin zoomaus
+* Minimap, joka näyttää missä kohtaa mappia ollaan (kun mappi ei mahdu kokonaan ruudulle)
+* Tabit, jotta voisi olla useampi mappi auki yhtä aikaa
+* Undo/redo -toiminnot
+* Useamman kuin yhden tiilen valitseminen tilesetistä ja lisääminen mappiin kerralla (shift/control pohjassa ja valitaan hiirellä)
 
 ## 6. Tuntikirjanpito
 
