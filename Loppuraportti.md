@@ -115,4 +115,10 @@ _* Pohdin suunnitelmassa missä tilesetin lataus ja käsittely kannattaisi tehd�
 
 ## 8. Tekijä + itsearvio
 
-* TODO
+* Tekijä: Aleksi Vuorela (H8346 / IIO14S1)
+* Antaisin itselleni pisteitä harkkatyöstä 27/30 pojoa
+    * Mielestäni käytin ja sovelsin monipuolisesti kurssilla opetettuja asioita.
+    * Opiskelin harkkatyötä varten myös täysin uusia asioita.
+    * Sain aikaiseksi toimivan, suunnitelman mukaisen ohjelman, jossa on useita haasteellisia toimintoja. Ohjelmasta tulee olemaan itselleni oikeasti hyötyä myös jatkossa.
+    * Mielestäni tein kaiken dokumentaation huolellisesti. Myös koodi on mielestäni laadukasta ja olen kommentoinut kaiken, mikä ei selitä itse itseään.
+    * Muutaman pisteen ottaisin pois, sillä en käyttänyt ADO.NETiä lainkaan, mutta en keksinyt sille oikein mitään järkevää käyttöä ohjelmaani.
