@@ -37,7 +37,7 @@ _* Pohdin suunnitelmassa missä tilesetin lataus ja käsittely kannattaisi tehd�
 
 ## 3. Kuvat + käyttöohjeet
 
-![](http://i.imgur.com/1yJGWan.png)
+![](http://i.imgur.com/CiYHU8v.png)
 ![](http://i.imgur.com/abs0h4p.png)
 ![](http://i.imgur.com/q2VENtK.png)
 ![](http://i.imgur.com/brusTUt.png)
