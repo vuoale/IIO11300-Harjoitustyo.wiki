@@ -24,7 +24,7 @@ _* Pohdin suunnitelmassa missä tilesetin lataus ja käsittely kannattaisi tehd�
 **Toteuttamatta jääneet toiminnalliset vaatimukset:**
 
 1. Tiilien poistaminen kentästä (totesin turhaksi, sillä uusia tiiliä voi pistää vanhojen päälle, jolloin vanha poistuu automaattisesti)
-2. Kentän zoomaus (ehkä toteutan vielä jos kerkeän)
+2. Kentän zoomaus (ei kerennyt)
 3. Mapin tallennus muihin tietovarastoihin kuin txt-filuun (totesin turhaksi, sillä käytän omissa peleissäni vain txt-filu pohjaisia kenttiä)
 
 **Ei-toiminnalliset vaatimukset:**
