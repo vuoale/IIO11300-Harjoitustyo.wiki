@@ -75,8 +75,29 @@ _* Pohdin suunnitelmassa missä tilesetin lataus ja käsittely kannattaisi tehd�
 
 ## 7. Analyysi
 
-* Harkkatyötä tehdessäni kurssilla opitut asiat "vahvistuivat": C# (olio-ohjelmointi, tietorakenteet, tiedostojen käsittely), WPF, XAML, DataBindaus, poikkeusten käsittely, kerrosarkkitehtuuri
-* Opin myös uusia asioita, joita kurssilla ei ollut: kuvien käsittely (bitmap, croppedbitmap), ...
+**Mitä opin?**
+
+* Harkkatyötä tehdessäni kurssilla opitut asiat "vahvistuivat": 
+    * C# (olio-ohjelmointi, tietorakenteet, tiedostojen käsittely), 
+    * WPF, 
+    * XAML, 
+    * DataBindaus, 
+    * poikkeusten käsittely, 
+    * syötteiden tarkistus,
+    * kerrosarkkitehtuuri,
+    * INotifyPropertyChanged,
+    * LINQ
+
+* Opin myös uusia asioita, joita kurssilla ei ollut: 
+    * kuvien käsittely (bitmap, croppedbitmap ym.),
+    * XAML templaatit ja tyylit
+
+**Suurimmat haasteet**
+
+* UI:n saaminen siistin näköiseksi
+    * Aina jäi tiilien väliin jotain rakoja ja muuta hässäkkää. 
+    * Piti käydä läpi käyttämieni eri kontrollien Microsoftin default templaatteja sekä tyylejä ja kaivella niistä, mitkä määritykset aiheuttivat ongelmia
+    * Opettelin tekemään omia XAML templaatteja ja tyylejä, joilla ylikirjoitin defaultit
 
 ## 8. Tekijä + itsearvio
 
